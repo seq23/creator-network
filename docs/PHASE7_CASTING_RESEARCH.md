@@ -37,7 +37,7 @@ Latina — and every generated shot states it, because models default to white w
   back, clear-framed glasses (trust cue), minimal gold studs, open expressive face. Blazer over plain tee; clean office
   with a bookshelf.
 
-## Camille Rose — wedding planning (weddingchecklistpdf.com)
+## Camille Rose — wedding planning (weddingplannerfree.com)
 - **Comparables:** Chenai (@bychenai — Harper's Bazaar "top planner", refined, experience-led, classic techniques),
   Georgina Rose (straight-talking tips), Kash (honest about the stress of planning), Krystal Gardenia (free planning
   wisdom, etiquette Q&A). Planners convert on *organised calm*, not bridal-model perfection. ([Socially Powerful](https://sociallypowerful.com/influencer/wedding-influencers), [Plan In Love](https://www.planinlove.com/25-top-wedding-influencers-on-tiktok/), [Heepsy](https://www.heepsy.com/top-tiktok/wedding))
