@@ -53,7 +53,7 @@ Threads and Instagram share one Meta login and connect to Buffer in one step; Ti
 | Email | `camille@weddingchecklistpdf.com` (Buffer account: `camille@weddingchecklistpdf.com`) |
 | Handle | `@camillerose.weddings` — fallback `@camille.plans.weddings` |
 | Display name | Camille Rose |
-| Link | https://weddingchecklistpdf.com |
+| Link | https://weddingplannerfree.com |
 | Birth year | 1997 |
 | Avatar | `media/identities/camille_rose/references/avatar_400.png` (sha256 dd05447f6b5b…) |
 | Bio — TikTok (62/80) | Romantic wedding. Project-managed planning. Virtual creator 🤖 |
