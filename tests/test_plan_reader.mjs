@@ -34,8 +34,8 @@ await ok('a reader that cannot be installed is FREE_READER_NOT_INSTALLED', async
   await assert.rejects(ensureReader({ importer: missing, install: () => 'npm ci exited 1' }), (e) => e.code === 'FREE_READER_NOT_INSTALLED');
 });
 
-await ok('the pinned reader loads from node_modules (the real path, no network)', async () => {
-  const m = await ensureReader({ install: () => 'install must not run when the reader is present' });
+await ok('the pinned reader loads, installed from package-lock when missing (the real path the daily job takes)', async () => {
+  const m = await ensureReader();
   assert.equal(typeof m.freeRead, 'function');
 });
 
