@@ -1,0 +1,7 @@
+{
+  "allow": [
+    { "glob": "scripts/identity-references.mjs", "group": "B", "reason": "manual persona reference images via the OpenAI image API; the plan has no image kind, so moving it changes the creators' faces (pending her ruling)" },
+    { "glob": "scripts/identity-contact-sheet.py", "group": "D", "reason": "label text on the contact sheet naming the image model, not a caller" },
+    { "glob": "media/identities/*/references/manifest.json", "group": "D", "reason": "provenance records naming the image model each reference came from, data not a caller" }
+  ]
+}

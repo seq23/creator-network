@@ -14,10 +14,7 @@ export function assessReadiness({root='.', policy, accounts, employees=['marcus_
  add('pipeline_floor',Number(policy?.minimum_pipeline_coverage_days)>=1,true,`coverage floor=${policy?.minimum_pipeline_coverage_days}`);
  add('runtime_wired',boolEnv('AUTONOMOUS_RUNTIME_WIRED'),true,'real PRECHECK→PERSIST step factory integration-tested');
  add('durable_state',boolEnv('DURABLE_STATE_CONFIGURED')&&env('CREATOR_STATE_API_URL')&&env('CREATOR_STATE_API_TOKEN'),true,'durable state API configured; live health is checked at runtime');
- add('openrouter_key',env('OPENROUTER_API_KEY'),true,'OpenRouter credential configured');
- add('generation_model',env('OPENROUTER_GENERATION_MODEL'),true,'generation model explicitly configured');
- add('qa_model',env('OPENROUTER_QA_MODEL'),true,'QA model explicitly configured');
- add('high_stakes_model',env('OPENROUTER_HIGH_STAKES_MODEL'),true,'high-stakes model explicitly configured');
+ add('openrouter_key',env('OPENROUTER_API_KEY'),true,'OpenRouter credential configured for the model plan\'s $0 lane (models come from boss-os chains.json, never from this repo)');
  const weeklyEnabled=String(process.env.WEEKLY_REPORT_DELIVERY_ENABLED||'').toLowerCase()==='true';
  add('weekly_email',weeklyEnabled&&env('WEEKLY_OWNER_EMAIL')&&env('WEEKLY_REPORT_FROM')&&env('WEEKLY_EMAIL_ENDPOINT')&&env('WEEKLY_EMAIL_TOKEN'),true,'weekly owner email enabled and fully configured');
  for(const e of employees){
