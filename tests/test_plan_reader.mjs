@@ -29,12 +29,12 @@ await ok('a reported cost from the reader is thrown, never swallowed', async () 
   await assert.rejects(planChat({ kind: 4, messages: [{ role: 'user', content: 'hi' }], read: async () => { throw new PaidCostError('cost 0.001'); } }), PaidCostError);
 });
 
-await ok('a reader that cannot be installed is FREE_READER_NOT_INSTALLED', async () => {
+await ok('a reader that is not installed is FREE_READER_NOT_INSTALLED, never installed at runtime', async () => {
   const missing = async () => { throw Object.assign(new Error('nope'), { code: 'ERR_MODULE_NOT_FOUND' }); };
-  await assert.rejects(ensureReader({ importer: missing, install: () => 'npm ci exited 1' }), (e) => e.code === 'FREE_READER_NOT_INSTALLED');
+  await assert.rejects(ensureReader({ importer: missing }), (e) => e.code === 'FREE_READER_NOT_INSTALLED');
 });
 
-await ok('the pinned reader loads, installed from package-lock when missing (the real path the daily job takes)', async () => {
+await ok('the pinned reader loads (installed by the workflow npm ci step)', async () => {
   const m = await ensureReader();
   assert.equal(typeof m.freeRead, 'function');
 });

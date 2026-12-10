@@ -17,6 +17,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
+      - name: Install the pinned packages (the plan reader)
+        run: npm ci --ignore-scripts --no-audit --no-fund
       - name: state-check — prove the lane reaches D1 and leave a receipt (Rule 0)
         env:
           CREATOR_STATE_API_URL: ${{ vars.CREATOR_STATE_API_URL }}
@@ -31,9 +33,6 @@ jobs:
           WEEKLY_OWNER_EMAIL: ${{ secrets.WEEKLY_OWNER_EMAIL }}
           WEEKLY_REPORT_FROM: ${{ secrets.WEEKLY_REPORT_FROM }}
           WEEKLY_REPORT_DELIVERY_ENABLED: ${{ vars.WEEKLY_REPORT_DELIVERY_ENABLED }}
-          OPENROUTER_GENERATION_MODEL: ${{ vars.OPENROUTER_GENERATION_MODEL }}
-          OPENROUTER_QA_MODEL: ${{ vars.OPENROUTER_QA_MODEL }}
-          OPENROUTER_HIGH_STAKES_MODEL: ${{ vars.OPENROUTER_HIGH_STAKES_MODEL }}
           AUTONOMOUS_RUNTIME_WIRED: ${{ vars.AUTONOMOUS_RUNTIME_WIRED }}
           DURABLE_STATE_CONFIGURED: ${{ vars.DURABLE_STATE_CONFIGURED }}
           CREATOR_STATE_API_URL: ${{ vars.CREATOR_STATE_API_URL }}
